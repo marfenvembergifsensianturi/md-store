@@ -100,7 +100,7 @@ export default function CheckoutPage() {
               <p className="text-[9px] font-black uppercase text-zinc-500 mb-2 tracking-wide text-center">Kirim Bukti Transfer / Kendala Ke:</p>
               <div className="grid grid-cols-2 gap-2 font-mono text-[10px]">
                 <a 
-                  href={`https://wa.me/6281234567890?text=Halo%20Admin%201,%20saya%20mau%20konfirmasi%20pembayaran%20MD%20STORE%20atas%20nama%20${encodeURIComponent(formData.name)}`}
+                  href={`https://wa.me/6281221633102?text=Halo%20Admin%201,%20saya%20mau%20konfirmasi%20pembayaran%20MD%20STORE%20atas%20nama%20${encodeURIComponent(formData.name)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="border border-black bg-zinc-50 hover:bg-black hover:text-white p-2.5 font-bold text-center block uppercase tracking-tight transition-colors"
@@ -108,7 +108,7 @@ export default function CheckoutPage() {
                   💬 Admin 1
                 </a>
                 <a 
-                  href={`https://wa.me/6289876543210?text=Halo%20Admin%202,%20saya%20mau%20konfirmasi%20pembayaran%20MD%20STORE%20atas%20nama%20${encodeURIComponent(formData.name)}`}
+                  href={`https://wa.me/6281294482418?text=Halo%20Admin%202,%20saya%20mau%20konfirmasi%20pembayaran%20MD%20STORE%20atas%20nama%20${encodeURIComponent(formData.name)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="border border-black bg-zinc-50 hover:bg-black hover:text-white p-2.5 font-bold text-center block uppercase tracking-tight transition-colors"
