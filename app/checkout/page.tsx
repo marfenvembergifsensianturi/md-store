@@ -91,9 +91,32 @@ export default function CheckoutPage() {
               />
             </div>
 
-            <p className="text-[9px] md:text-[10px] text-zinc-400 font-mono mb-5 uppercase leading-relaxed">
+            <p className="text-[9px] md:text-[10px] text-zinc-400 font-mono mb-4 uppercase leading-relaxed">
               Silahkan scan menggunakan aplikasi e-wallet atau bank transfer kamu.
             </p>
+
+            {/* INTEGRASI 2 ADMIN DI MODAL CHECKOUT */}
+            <div className="mb-5 border-t border-b border-dashed border-zinc-300 py-3 text-left">
+              <p className="text-[9px] font-black uppercase text-zinc-500 mb-2 tracking-wide text-center">Kirim Bukti Transfer / Kendala Ke:</p>
+              <div className="grid grid-cols-2 gap-2 font-mono text-[10px]">
+                <a 
+                  href={`https://wa.me/6281234567890?text=Halo%20Admin%201,%20saya%20mau%20konfirmasi%20pembayaran%20MD%20STORE%20atas%20nama%20${encodeURIComponent(formData.name)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="border border-black bg-zinc-50 hover:bg-black hover:text-white p-2.5 font-bold text-center block uppercase tracking-tight transition-colors"
+                >
+                  💬 Admin 1
+                </a>
+                <a 
+                  href={`https://wa.me/6289876543210?text=Halo%20Admin%202,%20saya%20mau%20konfirmasi%20pembayaran%20MD%20STORE%20atas%20nama%20${encodeURIComponent(formData.name)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="border border-black bg-zinc-50 hover:bg-black hover:text-white p-2.5 font-bold text-center block uppercase tracking-tight transition-colors"
+                >
+                  💬 Admin 2
+                </a>
+              </div>
+            </div>
 
             <div className="space-y-2">
               <button 
