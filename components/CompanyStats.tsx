@@ -28,7 +28,6 @@ export default function CompanyStats() {
           </p>
         </div>
 
-        {/* Stats Grid */}
         <div className="grid grid-cols-2 gap-8">
           {stats.map((stat, index) => (
             <motion.div 

@@ -1,9 +1,9 @@
-import type { Metadata } from "next"; // Tetap pakai "next" sesuai kode aslimu
+import type { Metadata } from "next"; 
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { CartProvider } from "@/context/CartContext";
 import ProgressBar from "@/components/ProgressBar";
-import { Suspense } from "react"; // Jalankan import Suspense untuk mengamankan useSearchParams
+import { Suspense } from "react"; // 
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });

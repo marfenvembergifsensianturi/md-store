@@ -29,7 +29,6 @@ export default function CheckoutPage() {
   return (
     <main className="min-h-screen bg-[#EFEFEF] pb-20 relative antialiased">
       <Navbar />
-      {/* Perubahan padding: px-4 untuk merapatkan margin di handphone */}
       <div className="max-w-[600px] mx-auto px-4 md:px-8 py-8 md:py-16">
         <h1 className="text-2xl md:text-3xl font-black uppercase mb-6 md:mb-8 text-center sm:text-left">
           Shipping Details
@@ -71,17 +70,14 @@ export default function CheckoutPage() {
         </form>
       </div>
 
-      {/* POP-UP BARCODE QRIS VISUAL */}
       {showQRModal && (
         <div className="fixed inset-0 bg-black/60 flex items-center justify-center z-[100] px-4 backdrop-blur-sm">
-          {/* Perubahan: max-w-[90%] atau max-w-sm agar tidak menabrak tepi hp */}
           <div className="bg-white p-6 md:p-8 border-2 border-black max-w-[360px] w-full text-center shadow-2xl animate-in fade-in zoom-in-95 duration-200">
             <h2 className="text-lg md:text-xl font-black uppercase mb-1">Pembayaran QRIS</h2>
             <p className="text-xs font-mono text-zinc-500 mb-5">
               Total Tagihan: <span className="text-black font-black">Rp {total.toLocaleString('id-ID')}</span>
             </p>
-            
-            {/* Box QR Code: responsive scaling */}
+          
             <div className="w-48 h-48 md:w-64 md:h-64 mx-auto border border-zinc-300 bg-white flex items-center justify-center p-2 mb-5">
               <img 
                 src="/qris-code.jpeg" 

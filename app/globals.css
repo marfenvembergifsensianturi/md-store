@@ -2,13 +2,12 @@
 
 @layer base {
   body {
-    background-color: #EFEFEF; /* Warna dasar kertas figma kamu */
+    background-color: #EFEFEF; 
     color: #000000;
     font-family: 'Helvetica Neue', Arial, sans-serif;
   }
 }
 
-/* Efek tombol minimalis panah figma */
 .btn-arrow {
   border: 1px solid #CCCCCC;
   padding: 8px 16px;

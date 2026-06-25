@@ -14,7 +14,6 @@ export default function ProgressBar() {
     NProgress.done();
   }, [pathname, searchParams]);
 
-  // Trigger loading saat pindah route
   useEffect(() => {
     NProgress.start();
   }, [pathname]);

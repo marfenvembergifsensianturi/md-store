@@ -37,10 +37,8 @@ function ProductsContent() {
     <motion.main initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="min-h-screen bg-[#EFEFEF]">
       <Navbar />
       
-      {/* Perubahan: grid-cols-1 di mobile, baru grid-cols-[250px,1fr] di desktop */}
       <div className="max-w-[1400px] mx-auto px-4 md:px-8 py-8 md:py-16 grid grid-cols-1 md:grid-cols-[250px,1fr] gap-8 md:gap-12">
         
-        {/* Sidebar Filter: Menjadi horizontal scroll di mobile, tetap vertikal di desktop */}
         <aside className="space-y-4 md:space-y-8 border-b border-zinc-300 md:border-0 pb-4 md:pb-0 overflow-x-auto md:overflow-x-visible whitespace-nowrap md:whitespace-normal scrollbar-none">
           <div>
             <h3 className="font-black uppercase mb-3 md:mb-4 text-xs md:text-sm tracking-wider">Categories</h3>
@@ -58,9 +56,7 @@ function ProductsContent() {
           </div>
         </aside>
 
-        {/* Content Area */}
         <div>
-          {/* Perubahan Header: Tumpuk vertikal di mobile, sejajar di desktop */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8 md:mb-12">
             <h1 className="text-3xl md:text-4xl font-black uppercase tracking-tight">{selectedCat}</h1>
             <select 
@@ -73,7 +69,6 @@ function ProductsContent() {
             </select>
           </div>
 
-          {/* Product Grid: 1 kolom di HP kecil, 2 kolom di HP besar/tablet, 3 kolom di desktop */}
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8">
             {sortedProducts.length > 0 ? (
               sortedProducts.map((product) => (

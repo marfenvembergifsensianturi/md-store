@@ -18,7 +18,6 @@ export default function Home() {
       <Navbar />
       <Hero />
       
-      {/* Kategori Visual */}
       <section className="max-w-[1400px] mx-auto px-8 py-16">
         <h2 className="text-xs font-bold uppercase tracking-widest text-zinc-500 mb-8">Browse by Category</h2>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
@@ -35,8 +34,7 @@ export default function Home() {
           ))}
         </div>
       </section>
-
-      {/* Best Sellers Grid */}
+      
       <section className="max-w-[1400px] mx-auto px-8 py-16">
         <div className="flex items-center justify-between mb-8">
           <h2 className="text-xl font-black uppercase">Best Sellers</h2>

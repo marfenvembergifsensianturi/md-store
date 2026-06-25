@@ -16,7 +16,6 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
 
   const clearCart = () => setCartItems([]);
 
-  // Fungsi total harga
   const getCartTotal = () => {
     return cartItems.reduce((acc, item) => acc + (item.price || 0), 0);
   };
